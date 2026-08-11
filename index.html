@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Indian Standard Time | IST Clock</title>
+
+  <!-- Google Fonts: Poppins for UI text, Rajdhani for the digit display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background glows -->
+  <div class="bg-glow bg-glow--one"></div>
+  <div class="bg-glow bg-glow--two"></div>
+
+  <main class="stage">
+    <section class="clock-card" id="clockCard">
+
+      <!-- Tricolor accent strip -->
+      <div class="tricolor-strip" aria-hidden="true">
+        <span class="band saffron"></span>
+        <span class="band white"><span class="chakra"></span></span>
+        <span class="band green"></span>
+      </div>
+
+      <header class="card-header">
+        <div class="badge">
+          <span class="badge-flag" aria-hidden="true">🇮🇳</span>
+          <span class="badge-text">India</span>
+        </div>
+        <p class="greeting" id="greeting">—</p>
+      </header>
+
+      <div class="time-display" id="timeDisplay" aria-live="polite">
+        <div class="digit-group" id="hoursGroup">
+          <span class="digit" id="hours">--</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="digit-group" id="minutesGroup">
+          <span class="digit" id="minutes">--</span>
+        </div>
+        <span class="colon">:</span>
+        <div class="digit-group" id="secondsGroup">
+          <span class="digit" id="seconds">--</span>
+        </div>
+        <span class="period" id="period">--</span>
+      </div>
+
+      <div class="date-row">
+        <span class="day" id="day">—</span>
+        <span class="divider">•</span>
+        <span class="date" id="date">—</span>
+      </div>
+
+      <footer class="card-footer">
+        <span class="tz-dot"></span>
+        <span class="tz-label">Indian Standard Time (IST) &middot; UTC+05:30</span>
+      </footer>
+
+    </section>
+
+    <p class="credit">Live clock synced to Asia/Kolkata</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
